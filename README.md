@@ -1,4 +1,4 @@
-# Hi there how are you doing **newton's** teritory here 👋
+# Hi there how are you doing ,**newton's** teritory here 👋
 ## I am currrently working on some projects 
 1. A simple C web server
   - Intended to have some templating language in it which will be more of the well known ER though it will be done by hand
